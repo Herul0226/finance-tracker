@@ -110,6 +110,4 @@ Project aplikasi Anda kini sudah dikonfigurasi menggunakan Capacitor dan siap di
 
 ## DEMO PROGRAMNYA : 
 
-```text
 https://herul0226.github.io/finance-tracker/
-```
