@@ -107,3 +107,6 @@ android/app/build/outputs/apk/debug/app-debug.apk
 **kelar!**
 
 Project aplikasi Anda kini sudah dikonfigurasi menggunakan Capacitor dan siap dibuild menjadi aplikasi Android (`.apk`).
+
+## DEMO PROGRAMNYA : **
+https://herul0226.github.io/finance-tracker/**
